@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sunil Dahiya | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="navbar container">
+      <h1 class="logo">Sunil Dahiya</h1>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-content container reveal">
+      <div class="hero-text">
+        <p class="subtitle">Hello, I am</p>
+        <h2>Sunil Dahiya</h2>
+        <p class="tagline">
+          AI Trainee passionate about building useful and intelligent digital experiences.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#contact">Let's Connect</a>
+          <button class="btn btn-outline" id="themeToggle" type="button">Toggle Theme</button>
+        </div>
+      </div>
+      <div class="hero-image-wrap">
+        <img
+          class="hero-image"
+          src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?auto=format&fit=crop&w=900&q=80"
+          alt="AI workspace setup"
+        />
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="section container reveal">
+      <h3>About Me</h3>
+      <div class="about-layout">
+        <p>
+          I am an AI Trainee with interest in machine learning, web development, and solving
+          real-world problems through technology. I enjoy learning new tools and building
+          projects that improve skills and create impact.
+        </p>
+        <img
+          class="about-image"
+          src="https://images.unsplash.com/photo-1484417894907-623942c8ee29?auto=format&fit=crop&w=900&q=80"
+          alt="Laptop coding desk"
+        />
+      </div>
+    </section>
+
+    <section id="skills" class="section container reveal">
+      <h3>My Skills</h3>
+      <div class="skills-grid">
+        <span class="skill-pill">HTML</span>
+        <span class="skill-pill">CSS</span>
+        <span class="skill-pill">JavaScript</span>
+        <span class="skill-pill">Python</span>
+        <span class="skill-pill">Machine Learning Basics</span>
+        <span class="skill-pill">Data Analysis</span>
+      </div>
+    </section>
+
+    <section id="projects" class="section container reveal">
+      <h3>Projects</h3>
+      <div class="project-cards">
+        <article class="card project-card tilt-card">
+          <img
+            class="project-image open-lightbox"
+            src="https://images.unsplash.com/photo-1531746790731-6c087fecd65a?auto=format&fit=crop&w=900&q=80"
+            alt="Chatbot concept interface"
+          />
+          <h4>AI Chatbot Prototype</h4>
+          <p>A beginner chatbot project built to understand NLP basics and conversation flow.</p>
+        </article>
+        <article class="card project-card tilt-card">
+          <img
+            class="project-image open-lightbox"
+            src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=900&q=80"
+            alt="Portfolio website design"
+          />
+          <h4>Portfolio Website</h4>
+          <p>A personal responsive portfolio to showcase profile, skills, and projects.</p>
+        </article>
+        <article class="card project-card tilt-card">
+          <img
+            class="project-image open-lightbox"
+            src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80"
+            alt="Analytics dashboard visual"
+          />
+          <h4>Data Insights Dashboard</h4>
+          <p>A small dashboard to visualize trends from sample datasets.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="footer">
+    <div class="container">
+      <h3>Contact</h3>
+      <p>Email: <a href="mailto:sunildahiya@example.com">sunildahiya@example.com</a></p>
+      <p id="greeting" class="greeting"></p>
+      <p class="copyright">© <span id="year"></span> Sunil Dahiya. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close image">x</button>
+    <img id="lightboxImage" alt="Preview image" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
